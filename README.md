@@ -44,13 +44,13 @@ Welcome to my data analyst portfolio! This repository showcases a collection of 
 - Domain Knowledge: Agriculture, Logistics, Transportation
 
 ## About Me
-I am a passionate data analyst with experience in agricultural and logistics data. This portfolio highlights my ability to derive insights from complex datasets and present them in user-friendly formats. Feel free to explore the dashboards and notebooks for detailed analyses.
+Data Scientist passionate about transforming data into actionable insights. Strong expertise in predictive analytics, ETL optimization, and cloud-based data solutions. Experienced in dashboard creation, machine learning, and end-to-end data projects.
+This portfolio highlights my ability to derive insights from complex datasets and present them in user-friendly formats. Feel free to explore the dashboards and notebooks for detailed analyses.
 
 ## Contact
-- LinkedIn: [Your LinkedIn Profile]
-- Email: [Your Email]
+- LinkedIn: [https://www.linkedin.com/in/badiss-jabou/]
+- Email: [jaboubadis@gmail.com]
 
 If you have any questions or collaboration opportunities, reach out!
 
 ---
-*Note: Some datasets may contain sensitive or proprietary information; visualizations and dashboards are anonymized where necessary.*
